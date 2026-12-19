@@ -1,0 +1,30 @@
+# Black Spruce | Inspired by https://github.com/if-not-nil/bark
+background = #060709
+foreground = #c6c8c7
+cursor-color = #e3b579
+cursor-text = #060709
+selection-background = #283743
+selection-foreground = #e4e6e3
+
+palette = 0=#060709
+palette = 1=#d77b73
+palette = 2=#92ae87
+palette = 3=#e3b579
+palette = 4=#789ec4
+palette = 5=#ad91bd
+palette = 6=#6facaa
+palette = 7=#c6c8c7
+palette = 8=#757f89
+palette = 9=#ed9990
+palette = 10=#aed09e
+palette = 11=#f4ce96
+palette = 12=#9bbadd
+palette = 13=#c9acda
+palette = 14=#8ccbc5
+palette = 15=#e4e6e3
+palette = 16=#d68f62
+palette = 17=#af826c
+palette = 18=#12161b
+palette = 19=#283743
+palette = 20=#a5aaae
+palette = 21=#f3f4ef

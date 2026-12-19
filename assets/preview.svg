@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="486" viewBox="0 0 1120 486">
+<title>Black Spruce — C++ syntax and terminal palette</title>
+<rect width="1120" height="486" rx="14" fill="#060709"/>
+<g font-family="Menlo,Consolas,monospace" font-size="21" fill="#c6c8c7">
+<text x="48" y="60" font-size="28" fill="#e4e6e3" font-weight="bold">Black Spruce</text>
+<text x="1072" y="58" text-anchor="end" fill="#a5aaae" font-size="18">lexer.cpp</text>
+<path d="M48 88H1072" stroke="#283743"/>
+<text x="48" y="138" fill="#757f89">1</text><text x="100" y="138" xml:space="preserve"><tspan fill="#757f89">// Read the next token</tspan></text>
+<text x="48" y="174" fill="#757f89">2</text><text x="100" y="174" xml:space="preserve"><tspan fill="#e3b579">Token</tspan><tspan fill="#789ec4"> next</tspan><tspan fill="#c6c8c7">(</tspan><tspan fill="#e3b579">Lexer</tspan><tspan fill="#c6c8c7">&amp; lexer) {</tspan></text>
+<text x="48" y="210" fill="#757f89">3</text><text x="100" y="210" xml:space="preserve"><tspan fill="#ad91bd">    if</tspan><tspan fill="#c6c8c7"> (lexer.</tspan><tspan fill="#789ec4">eof</tspan><tspan fill="#c6c8c7">()) </tspan><tspan fill="#ad91bd">return </tspan><tspan fill="#e3b579">Token</tspan><tspan fill="#c6c8c7">{</tspan><tspan fill="#6facaa">End</tspan><tspan fill="#c6c8c7">, </tspan><tspan fill="#92ae87">""</tspan><tspan fill="#c6c8c7">};</tspan></text>
+<text x="48" y="246" fill="#e3b579">4</text><text x="100" y="246" xml:space="preserve"><tspan fill="#ad91bd">    return </tspan><tspan fill="#c6c8c7">lexer.</tspan><tspan fill="#789ec4">scan</tspan><tspan fill="#c6c8c7">(</tspan><tspan fill="#d68f62">1</tspan><tspan fill="#c6c8c7">);</tspan></text>
+<text x="48" y="282" fill="#757f89">5</text><text x="100" y="282" xml:space="preserve"><tspan fill="#c6c8c7">}</tspan></text>
+</g>
+<rect x="48" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#060709"/>
+<rect x="177" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#d77b73"/>
+<rect x="306" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#92ae87"/>
+<rect x="435" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#e3b579"/>
+<rect x="564" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#789ec4"/>
+<rect x="693" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#ad91bd"/>
+<rect x="822" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#6facaa"/>
+<rect x="951" y="342" width="121" height="42" rx="5" stroke="#283743" fill="#c6c8c7"/>
+<rect x="48" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#757f89"/>
+<rect x="177" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#ed9990"/>
+<rect x="306" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#aed09e"/>
+<rect x="435" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#f4ce96"/>
+<rect x="564" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#9bbadd"/>
+<rect x="693" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#c9acda"/>
+<rect x="822" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#8ccbc5"/>
+<rect x="951" y="392" width="121" height="42" rx="5" stroke="#283743" fill="#e4e6e3"/>
+</svg>

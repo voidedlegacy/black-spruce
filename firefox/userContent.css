@@ -1,0 +1,170 @@
+/* Black Spruce */
+@-moz-document url-prefix("about:") {
+	body {
+		background-color: #060709 !important;
+		color: #c6c8c7 !important;
+	}
+
+
+	button:hover, .button:hover {
+		background-color: #e3b579 !important;
+		color: #060709 !important;
+	}
+
+	* {
+		--text-color:							#c6c8c7 !important;
+		--color-accent-primary:					light-dark(#e3b57955, #e3b579) !important;
+		--color-accent-secondary:				light-dark(#6facaa55, #6facaa) !important;
+	}
+
+	* {
+		--color-blue-0:  #789ec4 !important;
+		--color-blue-10: #789ec4 !important;
+		--color-blue-20: #789ec4 !important;
+		--color-blue-30: #789ec4 !important;
+		--color-blue-40: #789ec4 !important;
+		--color-blue-50: #789ec4 !important;
+		--color-blue-60: #789ec4 !important;
+		--color-blue-70: #789ec4 !important;
+		--color-blue-80: #789ec4 !important;
+		--color-blue-90: #789ec4 !important;
+		--color-cyan-0:  #6facaa !important;
+		--color-cyan-10: #6facaa !important;
+		--color-cyan-20: #6facaa !important;
+		--color-cyan-30: #6facaa !important;
+		--color-cyan-40: #6facaa !important;
+		--color-cyan-50: #6facaa !important;
+		--color-cyan-60: #6facaa !important;
+		--color-cyan-70: #6facaa !important;
+		--color-cyan-80: #6facaa !important;
+		--color-cyan-90: #6facaa !important;
+		--color-gray-0:  #fcfbff !important;
+		--color-gray-05: #f7f6fb !important;
+		--color-gray-10: #efedf2 !important;
+		--color-gray-15: #e3e2e7 !important;
+		--color-gray-20: #d6d5da !important;
+		--color-gray-25: #c7c6cb !important;
+		--color-gray-30: #b7b6ba !important;
+		--color-gray-35: #a6a4a9 !important;
+		--color-gray-40: #949297 !important;
+		--color-gray-45: #817f84 !important;
+		--color-gray-50: #67666a !important;
+		--color-gray-55: #515054 !important;
+		--color-gray-60: #3f3e42 !important;
+		--color-gray-65: #312f33 !important;
+		--color-gray-70: #252428 !important;
+		--color-gray-75: #1d1b1f !important;
+		--color-gray-80: #171519 !important;
+		--color-gray-85: #131215 !important;
+		--color-gray-90: #121114 !important;
+		--color-green-0:  #92ae87 !important;
+		--color-green-10: #92ae87 !important;
+		--color-green-20: #92ae87 !important;
+		--color-green-30: #92ae87 !important;
+		--color-green-40: #92ae87 !important;
+		--color-green-50: #92ae87 !important;
+		--color-green-60: #92ae87 !important;
+		--color-green-70: #92ae87 !important;
+		--color-green-80: #92ae87 !important;
+		--color-green-90: #92ae87 !important;
+		--color-orange-0:  #e3b579 !important;
+		--color-orange-10: #e3b579 !important;
+		--color-orange-20: #e3b579 !important;
+		--color-orange-30: #e3b579 !important;
+		--color-orange-40: #e3b579 !important;
+		--color-orange-50: #e3b579 !important;
+		--color-orange-60: #e3b579 !important;
+		--color-orange-70: #e3b579 !important;
+		--color-orange-80: #e3b579 !important;
+		--color-orange-90: #e3b579 !important;
+		--color-pink-0:  #e3b579 !important;
+		--color-pink-10: #e3b579 !important;
+		--color-pink-20: #e3b579 !important;
+		--color-pink-30: #e3b579 !important;
+		--color-pink-40: #e3b579 !important;
+		--color-pink-50: #e3b579 !important;
+		--color-pink-60: #e3b579 !important;
+		--color-pink-70: #e3b579 !important;
+		--color-pink-80: #e3b579 !important;
+		--color-pink-90: #e3b579 !important;
+		--color-purple-0:  #e3b579 !important;
+		--color-purple-10: #e3b579 !important;
+		--color-purple-20: #e3b579 !important;
+		--color-purple-30: #e3b579 !important;
+		--color-purple-40: #e3b579 !important;
+		--color-purple-50: #e3b579 !important;
+		--color-purple-60: #e3b579 !important;
+		--color-purple-70: #e3b579 !important;
+		--color-purple-80: #e3b579 !important;
+		--color-purple-90: #e3b579 !important;
+		--color-red-0:  #d77b73 !important;
+		--color-red-10: #d77b73 !important;
+		--color-red-20: #d77b73 !important;
+		--color-red-30: #d77b73 !important;
+		--color-red-40: #d77b73 !important;
+		--color-red-50: #d77b73 !important;
+		--color-red-60: #d77b73 !important;
+		--color-red-70: #d77b73 !important;
+		--color-red-80: #d77b73 !important;
+		--color-red-90: #d77b73 !important;
+		--color-violet-0:  #e3b579 !important;
+		--color-violet-10: #e3b579 !important;
+		--color-violet-20: #e3b579 !important;
+		--color-violet-30: #e3b579 !important;
+		--color-violet-40: #e3b579 !important;
+		--color-violet-50: #e3b579 !important;
+		--color-violet-60: #e3b579 !important;
+		--color-violet-70: #e3b579 !important;
+		--color-violet-80: #e3b579 !important;
+		--color-violet-90: #e3b579 !important;
+		--color-violet-desaturated-0:  #e3b579 !important;
+		--color-violet-desaturated-10: #e3b579 !important;
+		--color-violet-desaturated-20: #e3b579 !important;
+		--color-violet-desaturated-30: #e3b579 !important;
+		--color-violet-desaturated-40: #e3b579 !important;
+		--color-violet-desaturated-50: #e3b579 !important;
+		--color-violet-desaturated-60: #e3b579 !important;
+		--color-violet-desaturated-70: #e3b579 !important;
+		--color-violet-desaturated-80: #e3b579 !important;
+		--color-violet-desaturated-90: #e3b579 !important;
+		--color-yellow-0:  #f4ce96 !important;
+		--color-yellow-10: #f4ce96 !important;
+		--color-yellow-20: #f4ce96 !important;
+		--color-yellow-30: #f4ce96 !important;
+		--color-yellow-40: #f4ce96 !important;
+		--color-yellow-50: #f4ce96 !important;
+		--color-yellow-60: #f4ce96 !important;
+		--color-yellow-70: #f4ce96 !important;
+		--color-yellow-80: #f4ce96 !important;
+		--color-yellow-90: #f4ce96 !important;
+	}
+
+	* {
+		--background-color-box:					#12161b !important;
+		--background-color-box-info:			#12161b !important;
+		--background-color-information:		    #1e292f !important;
+		--background-color-canvas:				#060709 !important;
+		--border-color:							#283743 !important;
+		--border-color-deemphasized:			#283743 !important;
+		--button-background-color-muted:		#1e292f !important;
+		--button-text-color-ghost-disabled:		#757f89 !important;
+		--button-border:						2px solid var(--border-color) !important;
+		--table-row-background-color-alternate:	#12161b !important;
+		--text-color-accent-primary-selected:	var(--text-color) !important;
+	}
+
+	* {
+		--table-background-color:			var(--background-color-box) !important;
+		--table-border-color:				var(--border-color) !important;
+		--table-header-background-color:	var(--color-accent-primary) !important;
+		--table-row-background-color:		var(--background-color-canvas) !important;
+	}
+}
+
+@-moz-document url-prefix("about:") {
+  :root { color-scheme: dark !important; }
+}
+
+@-moz-document url("about:newtab"),url("about:home") {
+ body { --newtab-background-color:#060709 !important; --newtab-text-primary-color:#c6c8c7 !important; --newtab-background-color-secondary:#12161b !important; }
+}

@@ -1,0 +1,17 @@
+/* Black Spruce */
+:root {
+	--lwt-accent-color:                      #060709 !important;   /* frame */
+	--lwt-text-color:                        #c6c8c7 !important;
+	--toolbar-bgcolor:                       #12161b !important;
+	--toolbar-color:                         #c6c8c7 !important;
+	--toolbar-field-background-color:        #060709 !important;
+	--toolbar-field-color:                   #c6c8c7 !important;
+	--toolbar-field-focus-background-color:  #060709 !important;
+	--toolbar-field-focus-color:             #c6c8c7 !important;
+	--arrowpanel-background:                 #12161b !important;
+	--arrowpanel-color:                      #c6c8c7 !important;
+	--sidebar-background-color:              #12161b !important;
+	--sidebar-text-color:                    #c6c8c7 !important;
+	--tab-loading-fill:                      #6facaa !important;
+}
+#navigator-toolbox { background-color: #060709 !important; }

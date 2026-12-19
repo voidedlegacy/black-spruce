@@ -1,0 +1,34 @@
+{
+  "name": "Black Spruce",
+  "background": "#060709",
+  "foreground": "#c6c8c7",
+  "cursor": "#e3b579",
+  "selection": "#283743",
+  "selectionText": "#e4e6e3",
+  "ansi": [
+    "#060709",
+    "#d77b73",
+    "#92ae87",
+    "#e3b579",
+    "#789ec4",
+    "#ad91bd",
+    "#6facaa",
+    "#c6c8c7",
+    "#757f89",
+    "#ed9990",
+    "#aed09e",
+    "#f4ce96",
+    "#9bbadd",
+    "#c9acda",
+    "#8ccbc5",
+    "#e4e6e3"
+  ],
+  "extended": {
+    "16": "#d68f62",
+    "17": "#af826c",
+    "18": "#12161b",
+    "19": "#283743",
+    "20": "#a5aaae",
+    "21": "#f3f4ef"
+  }
+}
